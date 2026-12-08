@@ -1,0 +1,461 @@
+{
+  "generated_at_utc": "2026-12-08T11:38:39.412619+00:00",
+  "python": "3.13.14",
+  "data_sha256": "f7495e0c276d759600fe11cb6a69163742dd05ffb7dd8f4040271c91000a5695",
+  "train_size": 18,
+  "test_size": 6,
+  "vocabulary_size": 27,
+  "depth_comparison": [
+    {
+      "depth": 1,
+      "train": {
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.625,
+        "confusion_matrix": [
+          [
+            3,
+            6
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "pos",
+          "neg",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "pos"
+        ]
+      },
+      "test": {
+        "accuracy": 0.8333333333333334,
+        "macro_f1": 0.8285714285714285,
+        "confusion_matrix": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "pos"
+        ]
+      }
+    },
+    {
+      "depth": 2,
+      "train": {
+        "accuracy": 0.7777777777777778,
+        "macro_f1": 0.7662337662337663,
+        "confusion_matrix": [
+          [
+            5,
+            4
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg",
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "pos"
+        ]
+      },
+      "test": {
+        "accuracy": 0.8333333333333334,
+        "macro_f1": 0.8285714285714285,
+        "confusion_matrix": [
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "pos"
+        ]
+      }
+    },
+    {
+      "depth": 3,
+      "train": {
+        "accuracy": 0.8888888888888888,
+        "macro_f1": 0.8875,
+        "confusion_matrix": [
+          [
+            7,
+            2
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg"
+        ]
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg"
+        ]
+      }
+    },
+    {
+      "depth": 4,
+      "train": {
+        "accuracy": 0.9444444444444444,
+        "macro_f1": 0.9442724458204335,
+        "confusion_matrix": [
+          [
+            8,
+            1
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "pos",
+          "neg",
+          "neg",
+          "neg",
+          "neg"
+        ]
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg"
+        ]
+      }
+    },
+    {
+      "depth": 5,
+      "train": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            9,
+            0
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg"
+        ]
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg"
+        ]
+      }
+    },
+    {
+      "depth": 6,
+      "train": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            9,
+            0
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg",
+          "neg"
+        ]
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "predictions": [
+          "pos",
+          "pos",
+          "pos",
+          "neg",
+          "neg",
+          "neg"
+        ]
+      }
+    }
+  ],
+  "model_depth": 3,
+  "model": {
+    "label": "neg",
+    "count": 18,
+    "word": "拖沓",
+    "gain": 0.10000000000000003,
+    "yes": {
+      "label": "neg",
+      "count": 3
+    },
+    "no": {
+      "label": "pos",
+      "count": 15,
+      "word": "单薄",
+      "gain": 0.11076923076923068,
+      "yes": {
+        "label": "neg",
+        "count": 2
+      },
+      "no": {
+        "label": "pos",
+        "count": 13,
+        "word": "混乱",
+        "gain": 0.1742872512103283,
+        "yes": {
+          "label": "neg",
+          "count": 2
+        },
+        "no": {
+          "label": "pos",
+          "count": 11
+        }
+      }
+    }
+  },
+  "rules": [
+    "有「拖沓」 → 判为负面（3 条训练样本）",
+    "无「拖沓」 → 有「单薄」 → 判为负面（2 条训练样本）",
+    "无「拖沓」 → 无「单薄」 → 有「混乱」 → 判为负面（2 条训练样本）",
+    "无「拖沓」 → 无「单薄」 → 无「混乱」 → 判为正面（11 条训练样本）"
+  ],
+  "diagnostic_cases": [
+    {
+      "text": "配乐 动听 情节 拖沓",
+      "expected": "neg",
+      "prediction": "neg",
+      "path": "有「拖沓」",
+      "unknown_words": [],
+      "correct": true
+    },
+    {
+      "text": "配乐 动听 情节",
+      "expected": "pos",
+      "prediction": "pos",
+      "path": "无「拖沓」 → 无「单薄」 → 无「混乱」",
+      "unknown_words": [],
+      "correct": true
+    },
+    {
+      "text": "配乐 刺耳 表演 生硬",
+      "expected": "neg",
+      "prediction": "pos",
+      "path": "无「拖沓」 → 无「单薄」 → 无「混乱」",
+      "unknown_words": [],
+      "correct": false
+    },
+    {
+      "text": "情节 老套 不 推荐",
+      "expected": "neg",
+      "prediction": "pos",
+      "path": "无「拖沓」 → 无「单薄」 → 无「混乱」",
+      "unknown_words": [],
+      "correct": false
+    },
+    {
+      "text": "情节 不 拖沓",
+      "expected": "pos",
+      "prediction": "neg",
+      "path": "有「拖沓」",
+      "unknown_words": [],
+      "correct": false
+    },
+    {
+      "text": "剧情 糟糕 失望",
+      "expected": "neg",
+      "prediction": "pos",
+      "path": "无「拖沓」 → 无「单薄」 → 无「混乱」",
+      "unknown_words": [
+        "剧情",
+        "失望",
+        "糟糕"
+      ],
+      "correct": false
+    }
+  ],
+  "diagnostic_note": "人工构造的错误分析案例，其中部分取自训练集；不作为独立测试集估计。",
+  "baseline_accuracy": 0.5
+}

@@ -1,0 +1,241 @@
+[
+  {
+    "words": [
+      "节奏",
+      "紧凑",
+      "情节",
+      "精彩"
+    ],
+    "label": "pos",
+    "split": "train"
+  },
+  {
+    "words": [
+      "表演",
+      "自然",
+      "情节",
+      "感人"
+    ],
+    "label": "pos",
+    "split": "train"
+  },
+  {
+    "words": [
+      "故事",
+      "有趣",
+      "镜头",
+      "精彩"
+    ],
+    "label": "pos",
+    "split": "train"
+  },
+  {
+    "words": [
+      "角色",
+      "鲜明",
+      "结尾",
+      "感人"
+    ],
+    "label": "pos",
+    "split": "train"
+  },
+  {
+    "words": [
+      "表演",
+      "自然",
+      "配乐",
+      "动听"
+    ],
+    "label": "pos",
+    "split": "train"
+  },
+  {
+    "words": [
+      "节奏",
+      "紧凑",
+      "值得",
+      "推荐"
+    ],
+    "label": "pos",
+    "split": "train"
+  },
+  {
+    "words": [
+      "故事",
+      "精彩",
+      "推荐"
+    ],
+    "label": "pos",
+    "split": "train"
+  },
+  {
+    "words": [
+      "镜头",
+      "漂亮",
+      "配乐",
+      "动听"
+    ],
+    "label": "pos",
+    "split": "train"
+  },
+  {
+    "words": [
+      "情节",
+      "有趣",
+      "角色",
+      "鲜明"
+    ],
+    "label": "pos",
+    "split": "train"
+  },
+  {
+    "words": [
+      "配乐",
+      "动听",
+      "情节",
+      "感人"
+    ],
+    "label": "pos",
+    "split": "test"
+  },
+  {
+    "words": [
+      "节奏",
+      "紧凑",
+      "表演",
+      "自然"
+    ],
+    "label": "pos",
+    "split": "test"
+  },
+  {
+    "words": [
+      "故事",
+      "有趣",
+      "结尾",
+      "精彩"
+    ],
+    "label": "pos",
+    "split": "test"
+  },
+  {
+    "words": [
+      "情节",
+      "拖沓",
+      "故事",
+      "无聊"
+    ],
+    "label": "neg",
+    "split": "train"
+  },
+  {
+    "words": [
+      "角色",
+      "单薄",
+      "表演",
+      "生硬"
+    ],
+    "label": "neg",
+    "split": "train"
+  },
+  {
+    "words": [
+      "结尾",
+      "混乱",
+      "节奏",
+      "拖沓"
+    ],
+    "label": "neg",
+    "split": "train"
+  },
+  {
+    "words": [
+      "镜头",
+      "混乱",
+      "故事",
+      "无聊"
+    ],
+    "label": "neg",
+    "split": "train"
+  },
+  {
+    "words": [
+      "配乐",
+      "刺耳",
+      "表演",
+      "生硬"
+    ],
+    "label": "neg",
+    "split": "train"
+  },
+  {
+    "words": [
+      "情节",
+      "老套",
+      "不",
+      "推荐"
+    ],
+    "label": "neg",
+    "split": "train"
+  },
+  {
+    "words": [
+      "角色",
+      "单薄",
+      "故事",
+      "老套"
+    ],
+    "label": "neg",
+    "split": "train"
+  },
+  {
+    "words": [
+      "节奏",
+      "拖沓",
+      "配乐",
+      "刺耳"
+    ],
+    "label": "neg",
+    "split": "train"
+  },
+  {
+    "words": [
+      "情节",
+      "混乱",
+      "结尾",
+      "突兀"
+    ],
+    "label": "neg",
+    "split": "train"
+  },
+  {
+    "words": [
+      "配乐",
+      "动听",
+      "情节",
+      "拖沓"
+    ],
+    "label": "neg",
+    "split": "test"
+  },
+  {
+    "words": [
+      "节奏",
+      "拖沓",
+      "表演",
+      "生硬"
+    ],
+    "label": "neg",
+    "split": "test"
+  },
+  {
+    "words": [
+      "故事",
+      "老套",
+      "结尾",
+      "混乱"
+    ],
+    "label": "neg",
+    "split": "test"
+  }
+]
