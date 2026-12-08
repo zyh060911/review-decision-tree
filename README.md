@@ -16,7 +16,9 @@ python experiment.py --text "配乐 动听 情节 拖沓"
 核心代码及数据来自课程 Apache-2.0 工程，见 NOTICE.md 和 LICENSE。
 screenshots 包含课程网页截图 playground-depth3.jpg 和本机终端运行截图 local-run.png。
 
+## 仓库
+https://github.com/zyh060911/review-decision-tree
+
 ## 提交说明
-- 仓库地址：发布后填入 `https://github.com/<用户名>/review-decision-tree`，并同步写入课程实验报告首页。
-- 提交前确认 `results/` 与 `screenshots/` 已包含运行日志、结果页面和两张截图。
-- 实验报告另见上级目录的 `25051103_AI_course_report_润色版.docx`。
+- `results/` 包含运行日志、结果页面和逐条预测记录；`screenshots/` 包含课程网页截图 playground-depth3.jpg 与本机终端运行截图 local-run.png。
+- 实验报告见上级目录的 `25051103_AI_course_report_排版版.docx`。
